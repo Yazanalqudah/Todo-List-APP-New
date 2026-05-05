@@ -1,17 +1,43 @@
-# todo_app_lesson10_1
+# Todo List App
 
-A new Flutter project.
+A simple and clean Flutter application for managing daily tasks.  
+The app allows users to add tasks, mark them as completed, delete individual tasks, and delete all tasks.  
+Tasks are stored locally using SQLite, so the data remains saved even after closing the app.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Add new tasks
+- Mark tasks as completed or not completed
+- Delete a single task
+- Delete all tasks
+- Display task completion counter
+- Store tasks locally using SQLite
+- Simple and user-friendly interface
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- SQLite
+- sqflite package
+- path package
+
+---
+
+## Project Structure
+
+```text
+lib/
+│
+├── main.dart
+│
+├── database/
+│   └── database_helper.dart
+│
+└── widgets/
+    ├── counter.dart
+    └── todo-card.dart
